@@ -9,6 +9,12 @@
 <meta name="citation_author" content="Jiahua Dong">
 <meta name="citation_author" content="Shuai Tang">
 <meta name="citation_author" content="Yu-Xiong Wang">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_arxiv_id" content="2612.51197">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.51197">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2612.51197">
+<link rel="canonical" href="https://worldrw.github.io/">
+<meta property="og:url" content="https://worldrw.github.io/">
 <meta property="og:title" content="WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene">
 <meta property="og:description" content="WorldRW jointly generates video and a 3D Gaussian scene online at 7 fps.">
 <style>
@@ -451,7 +457,13 @@ footer{text-align:center;padding-top:28px;color:var(--muted);font-size:15px}
  .timebar{grid-template-columns:87px minmax(0,1fr) 48px;gap:8px;font-size:16px}
  .timebar small{display:block;margin:0;font-size:13px}
 }
-
+@media(max-width:440px){
+  .resources{gap:6px}
+  .resources a{padding-inline:9px;gap:4px;font-size:14px}
+}
+@media(max-width:380px){
+  .resources a{padding-inline:8px}
+}
 </style>
 </head>
 <body id="top">
@@ -475,8 +487,9 @@ footer{text-align:center;padding-top:28px;color:var(--muted);font-size:15px}
   <img src="media/paper/google.png" alt="Google" width="114" height="39">
 </div>
 <div class="resources">
-  <a href="WorldRW.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l5 5V21.5H6zM14 3v5h5M9 12h7m-7 4h5"/></svg>Paper</a>
-  <a href="https://github.com/Dongjiahua/worldrw" target="_blank" rel="noopener" title="Official implementation on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code</a>
+  <a href="https://arxiv.org/abs/2612.51197" target="_blank" rel="noopener" title="arXiv:2612.51197"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15m2-10H4v15h15v-7"/></svg>arXiv</a>
+  <a href="https://arxiv.org/pdf/2612.51197" target="_blank" rel="noopener" title="Read the paper on arXiv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l5 5V21.5H6zM14 3v5h5M9 12h7m-7 4h5"/></svg>PDF</a>
+  <a href="https://github.com/Dongjiahua/worldrw" target="_blank" rel="noopener" title="Official GitHub repository (code not yet available)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code</a>
   <a href="#citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H8Q5 3 5 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3h1m6-18h1q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3h-1"/></svg>BibTeX</a>
 </div>
 <p class="overview-takeaway">WorldRW jointly generates video and a 3D Gaussian scene online at <a href="#runtime">7 fps</a>.</p>
@@ -560,10 +573,14 @@ footer{text-align:center;padding-top:28px;color:var(--muted);font-size:15px}
 <h3>Multi-view input</h3><div class="stack"><div class="v"><div class="heads" style="grid-template-columns:1fr"><span>Five real input views</span></div><img class="fig" src="media/samples/multiview-inputs.jpg"></div><div class="pl one" data-items="[{&quot;v&quot;: &quot;media/samples/furniture-showroom.mp4&quot;, &quot;i&quot;: &quot;media/samples/furniture-showroom_in.jpg&quot;, &quot;n&quot;: &quot;Furniture showroom (DL3DV test scene)&quot;, &quot;s&quot;: 3.0}]"><div class="plw"><button class="nav prev" aria-label="previous sample">&#8249;</button><div class="pgrid"><div class="side"><div><div class="pt">3D Gaussian render</div><canvas class="pc cr" width="832" height="480"></canvas></div><div><div class="pt">3D scene</div><canvas class="pc cb" width="832" height="480"></canvas></div></div><div class="mainp"><div class="pt"><span>Generated video</span><span class="nm">Furniture showroom (DL3DV test scene)</span></div><div class="mv"><video src="media/samples/furniture-showroom.mp4" muted loop playsinline preload="metadata"></video><span class="spd">3× speed</span><figure class="inset"><img src="media/samples/furniture-showroom_in.jpg" alt="input image"><figcaption>Input</figcaption></figure></div><div class="ctl"><button class="pp" aria-label="play / pause"></button><input class="sk" type="range" min="0" max="1000" value="0" aria-label="Seek video"><span class="tm">0:00 / 0:00</span></div></div></div><button class="nav next" aria-label="next sample">&#8250;</button></div><div class="thumbs"><button class="th on" data-k="0" title="Furniture showroom (DL3DV test scene)" aria-label="Furniture showroom (DL3DV test scene)"><img src="media/samples/furniture-showroom_in.jpg" alt="" loading="lazy"></button></div></div></div></section>
 <section id="citation"><div class="citehead"><h2>Citation</h2><button id="copy" type="button" aria-live="polite">Copy BibTeX</button></div>
 <pre id="bib">@misc{dong2026worldrw,
-  title  = {{WorldRW}: Consistent Long-Range World Generation by Learning to
-            Read and Write an Online {3D} Gaussian Scene},
-  author = {Dong, Jiahua and Tang, Shuai and Wang, Yu-Xiong},
-  year   = {2026}
+  title         = {{WorldRW}: Consistent Long-Range World Generation by Learning to
+                   Read and Write an Online {3D} Gaussian Scene},
+  author        = {Dong, Jiahua and Tang, Shuai and Wang, Yu-Xiong},
+  year          = {2026},
+  eprint        = {2612.51197},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.51197}
 }</pre></section>
 <footer><a href="#top">Back to top</a></footer>
 </main>
